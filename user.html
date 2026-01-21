@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>User Dashboard</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="min-h-screen bg-gradient-to-br from-green-300 via-green-500 to-green-600 flex justify-center items-center text-white">
+
+ 
+  <div class="absolute top-4 left-4">
+    <button onclick="history.back()"
+      class="bg-yellow-300 text-black px-4 py-2 rounded hover:bg-white/40 transition">
+       Back
+    </button>
+  </div>
+
+  <div class="bg-white/50 backdrop-blur-xl p-8 rounded-2xl shadow-xl w-[520px]">
+    <h2 class="text-xl font-bold mb-4">Submit Complaint</h2>
+
+    <select id="workplace" class="w-full p-2 rounded bg-white/80 text-black mb-3">
+      <option value="">Select Workplace</option>
+      <option>Cyber Crime</option>
+      <option>College</option>
+      <option>Office</option>
+      <option>Public Place</option>
+      <option>Home</option>
+      <option>Other</option>
+    </select>
+
+    <input id="location" placeholder="Location"
+      class="w-full p-2 rounded bg-white/80 text-black mb-3">
+
+    <input type="date" id="date"
+      class="w-full p-2 rounded bg-white/80 text-black mb-3">
+
+    <textarea id="complaint" placeholder="Complaint description..."
+      class="w-full p-2 rounded bg-white/80 text-black mb-3"></textarea>
+
+    <input type="file" id="proof"
+      class="w-full p-2 rounded bg-white/80 text-black mb-4">
+
+    <div class="mb-3">
+      <p class="font-semibold">Submit as Anonymous?</p>
+      <label><input type="radio" name="anon" value="true" checked onclick="toggleDetails()"> Yes</label>
+      <label class="ml-6"><input type="radio" name="anon" value="false" onclick="toggleDetails()"> No</label>
+    </div>
+
+    <div id="personalDetails" class="hidden space-y-2 mb-4">
+      <input id="name" placeholder="Full Name" class="w-full p-2 rounded bg-white/80 text-black">
+      <input id="email" placeholder="Email" class="w-full p-2 rounded bg-white/80 text-black">
+      <input id="phone" placeholder="Phone" class="w-full p-2 rounded bg-white/80 text-black">
+    </div>
+
+    <button onclick="submitComplaint()"
+      class="w-full bg-green-600 py-2 rounded hover:bg-black/80 transition">
+      Submit Complaint
+    </button>
+  </div>
+
+<script src="app.js"></script>
+</body>
+</html>

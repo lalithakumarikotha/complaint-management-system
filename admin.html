@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Dashboard</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="min-h-screen bg-gradient-to-br from-slate-900 via-purple-900 to-indigo-900 p-8 text-white relative">
+
+ 
+  <div class="absolute top-4 left-4">
+    <button onclick="history.back()"
+      class="bg-white/20 px-4 py-2 rounded hover:bg-white/40 transition">
+       Back
+    </button>
+  </div>
+
+  <h1 class="text-3xl font-bold mb-6 mt-10">Admin Dashboard</h1>
+
+  <div class="mb-4">
+    <label>Filter Anonymous:</label>
+    <select id="filter" onchange="loadComplaints()" class="text-black p-2 rounded ml-2">
+      <option value="all">All</option>
+      <option value="true">Anonymous</option>
+      <option value="false">Not Anonymous</option>
+    </select>
+  </div>
+
+  <div class="bg-white/10 backdrop-blur-xl rounded-xl overflow-x-auto">
+    <table class="w-full">
+      <thead class="bg-white/20">
+  <tr>
+    <th class="p-3">Name</th>
+    <th class="p-3">Mobile</th>
+    <th class="p-3">Workplace</th>
+    <th class="p-3">Date</th>
+    <th class="p-3">Status</th>
+    <th class="p-3">Actions</th>
+  </tr>
+</thead>
+
+      <tbody id="complaints"></tbody>
+    </table>
+  </div>
+
+
+<script src="app.js"></script>
+</body>
+</html>

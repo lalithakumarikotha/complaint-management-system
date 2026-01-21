@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Select Role</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="min-h-screen bg-gradient-to-bl from-pink-100 to-pink-100 flex justify-center items-center ">
+
+  <div class="absolute top-4 left-4">
+    <button onclick="history.back()"
+      class="bg-yellow-400 text-black px-4 py-2 rounded hover:bg-white/90 transition">
+      Back
+    </button>
+  </div>
+
+  <div class="bg-white backdrop-blur-xl p-10 rounded-2xl shadow-2xl text-center space-y-6 text-dark">
+    <h2 class="text-2xl font-bold">Login As</h2>
+
+    <button onclick="location.href='user.html'"
+      class="w-60 bg-blue-500 py-3 rounded hover:bg-black/70 transition">
+     User Login
+    </button>
+
+    <button onclick="location.href='admin-login.html'"
+      class="w-60 bg-red-500 py-3 rounded hover:bg-black/70 transition">
+       Admin Login
+    </button>
+  </div>
+
+</body>
+</html>

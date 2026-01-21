@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Login</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="min-h-screen bg-gradient-to-br from-slate-600 via-purple-700 to-indigo-900 flex justify-center items-center text-white">
+
+ 
+  <div class="absolute top-4 left-4">
+    <button onclick="history.back()"
+      class="bg-white/20 px-4 py-2 rounded hover:bg-white/40 transition">
+       Back
+    </button>
+  </div>
+
+  <div class="bg-white/50 backdrop-blur-xl p-8 rounded-2xl shadow-xl w-[350px]">
+    <h2 class="text-xl font-bold mb-4">Admin Login</h2>
+
+    <input type="text" id="adminEmail" placeholder="Admin Email"
+      class="w-full p-2 rounded bg-white/80 text-black mb-3">
+
+    <input type="password" id="adminPassword" type="password" placeholder="Password"
+      class="w-full p-2 rounded bg-white/80 text-black mb-4">
+
+    <button onclick="adminLogin()"
+      class="w-full bg-red-600 py-2 rounded hover:bg-black transition">
+      Login
+    </button>
+  </div>
+
+<script src="app.js"></script>
+</body>
+</html>
